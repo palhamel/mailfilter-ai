@@ -45,7 +45,7 @@
     "@types/imap": "^0.8.40",
     "@types/mailparser": "^3.10.0",
     "@types/node": "^26.6.12",
-    "@types/nodemailer": "^8.0.1",
+    "@types/nodemailer": "^8.0.2",
     "eslint": "^10.17.0",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3",
